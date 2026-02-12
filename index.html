@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LMS UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ALERT -->
+<div id="alertBox"></div>
+
+<!-- LOGIN -->
+<section id="loginPage">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <p class="error" id="userErr"></p>
+
+  <input type="password" id="password" placeholder="Password">
+  <p class="error" id="passErr"></p>
+
+  <button id="loginBtn">Login</button>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboardPage" class="hidden">
+
+  <button id="menuBtn">☰</button>
+  <button id="themeBtn">🌙</button>
+
+  <aside id="sidebar">
+    <a data-page="dashboard" class="active">Dashboard</a>
+    <a data-page="courses">Courses</a>
+    <a data-page="assignments">Assignments</a>
+    <a data-page="profile">Profile</a>
+  </aside>
+
+  <main>
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="page">
+      <h2>Dashboard</h2>
+      <div id="cards"></div>
+    </div>
+
+    <!-- COURSES -->
+    <div id="courses" class="page hidden">
+      <h2>Courses</h2>
+      <div id="courseList"></div>
+    </div>
+
+    <!-- ASSIGNMENTS -->
+    <div id="assignments" class="page hidden">
+      <h2>Assignments</h2>
+      <div id="assignmentList"></div>
+    </div>
+
+    <!-- PROFILE -->
+    <div id="profile" class="page hidden">
+      <h2>Profile</h2>
+      <input id="profileName" value="Student Name" disabled>
+      <button id="editProfileBtn">Edit Profile</button>
+    </div>
+  </main>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

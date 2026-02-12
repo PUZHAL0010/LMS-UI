@@ -1,0 +1,118 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+#loginPage {
+  width: 300px;
+  margin: 100px auto;
+}
+
+button {
+  padding: 8px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+#sidebar {
+  width: 200px;
+  background: #333;
+  height: 100vh;
+  position: fixed;
+  left: -200px;
+  top: 0;
+  transition: 0.3s;
+}
+
+#sidebar a {
+  display: block;
+  padding: 15px;
+  color: white;
+  cursor: pointer;
+}
+
+#sidebar a.active {
+  background: #555;
+}
+
+#sidebar.show {
+  left: 0;
+}
+
+main {
+  margin-left: 20px;
+  padding: 20px;
+}
+
+#cards {
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 150px;
+}
+
+.course-card,
+.assignment-card {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.active {
+  color: green;
+}
+
+.completed {
+  color: gray;
+}
+
+.pending {
+  color: orange;
+}
+
+.submitted {
+  color: green;
+}
+
+.late {
+  color: red;
+}
+
+#alertBox {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+}
+
+.alert {
+  background: #333;
+  color: white;
+  padding: 10px;
+  margin-bottom: 5px;
+}
+
+/* DARK MODE */
+.dark {
+  background: #222;
+  color: white;
+}
+
+.dark .card,
+.dark .course-card,
+.dark .assignment-card {
+  background: #333;
+}
